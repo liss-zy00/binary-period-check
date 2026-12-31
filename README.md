@@ -36,7 +36,6 @@ The number in brackets is the uncertainty in the last digit. How much of the bri
 |---|---|
 | The periods, with uncertainties | [`results/periods.csv`](results/periods.csv) |
 | The script | [`code/check_periods.py`](code/check_periods.py) |
-| The message to VSX | [`notice_to_vsx.md`](notice_to_vsx.md) |
 
 ## Reproduce
 
