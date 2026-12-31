@@ -1,0 +1,4 @@
+name,published_d,measured_d,error_d,n_points,explained_at_published,explained_at_measured
+OZ Dra,0.136647,0.13675958,7e-08,4020,0.014,0.677
+BS Tri,0.0668501,0.06686868,1.7e-08,1736,0.02,0.455
+SDSS J115857.33+152921.4,0.06666328,0.36005755,4.2e-06,1340,0.006,0.155

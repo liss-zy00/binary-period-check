@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Binary period check: three published orbital periods that do not fit the data"
+message: "If you use this work, please cite this repository and the Zwicky Transient Facility (IRSA)."
+type: software
+authors:
+  - alias: Lizzy
+repository-code: "https://github.com/liss-zy00/binary-period-check"
+license: MIT
+date-released: 2026-12-30
